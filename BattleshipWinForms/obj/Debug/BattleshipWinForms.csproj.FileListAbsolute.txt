@@ -1,0 +1,11 @@
+C:\Users\kk637\source\repos\BattleshipWinForms\bin\Debug\BattleshipWinForms.exe.config
+C:\Users\kk637\source\repos\BattleshipWinForms\bin\Debug\BattleshipWinForms.exe
+C:\Users\kk637\source\repos\BattleshipWinForms\bin\Debug\BattleshipWinForms.pdb
+C:\Users\kk637\source\repos\BattleshipWinForms\obj\Debug\BattleshipWinForms.csproj.AssemblyReference.cache
+C:\Users\kk637\source\repos\BattleshipWinForms\obj\Debug\BattleshipWinForms.Properties.Resources.resources
+C:\Users\kk637\source\repos\BattleshipWinForms\obj\Debug\BattleshipWinForms.csproj.GenerateResource.cache
+C:\Users\kk637\source\repos\BattleshipWinForms\obj\Debug\BattleshipWinForms.csproj.CoreCompileInputs.cache
+C:\Users\kk637\source\repos\BattleshipWinForms\obj\Debug\BattleshipWinForms.exe
+C:\Users\kk637\source\repos\BattleshipWinForms\obj\Debug\BattleshipWinForms.pdb
+C:\Users\kk637\source\repos\BattleshipWinForms\obj\Debug\BattleshipWinForms.exe.config
+C:\Users\kk637\source\repos\BattleshipWinForms\obj\Debug\BattleshipWinForms.MainForm.resources
